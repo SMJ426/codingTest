@@ -1,0 +1,2 @@
+alp = input()
+print(alp)
